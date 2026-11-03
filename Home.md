@@ -1,5 +1,10 @@
 # A sintaxe básica do markdown
 
+
+[Ir para a página extra](extra)
+
+[Listas](#listas) | [Imagens](#imagens) | [Código](#bloco-de-código)
+
 ## Parágrafos
 
 Acima está um cabecalho de nivel 2. 
@@ -58,6 +63,8 @@ Para criar um link é preciso indicar o texto que vai aparecer e o LINK de liga�
 Inserir uma imagem é atraves de um ponto de exclamação ! antes do link
 
 ![markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+## Bloco de código
 
 ```python
 def soma(lista):

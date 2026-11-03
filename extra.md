@@ -1,5 +1,8 @@
 # A sintaxe não-standard
 
+[Voltar a página principal](home)
+
+
 ## Tabelas
 
 | Número | Nome | Morada |
